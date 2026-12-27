@@ -3,13 +3,13 @@
     <label for="chooseUserAutocomplete">Sök och välj användare</label>
   </div>
   <div>
-    <p-autoComplete id="chooseUserAutocomplete" [(ngModel)]="selectedAddUser" [showEmptyMessage]="true" emptyMessage="Ingen användare hittad" [suggestions]="suggestedUsers" (completeMethod)="searchUsers($event)" field="username" [minLength]="1" [size]="6" (onSelect)="userSelected($event)"></p-autoComplete>
+    <p-autoComplete id="chooseUserAutocomplete" [(ngModel)]="selectedAddUser" [showEmptyMessage]="true" emptyMessage="Ingen användare hittad" [suggestions]="suggestedUsers" (completeMethod)="searchUsers($event)" optionLabel="username" [minQueryLength]="1" (onSelect)="userSelected($event)"></p-autoComplete>
   </div>
   <div>
     <p-listbox [options]="usersToSave" [(ngModel)]="selectedSaveUser" optionLabel="username" emptyMessage="Ingen användare tillagd" >
       <ng-template let-user pTemplate="item">
         <div>
-          {{user.username}} <p-button icon="pi pi-times" styleClass="p-button-rounded p-button-text" (click)="deleteUser(user)"></p-button>
+          {{user.username}} <p-button icon="pi pi-times" [rounded]="true" [text]="true" (click)="deleteUser(user)"></p-button>
         </div>
       </ng-template>
     </p-listbox>
