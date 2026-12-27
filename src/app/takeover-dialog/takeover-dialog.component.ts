@@ -6,9 +6,10 @@ import {Route} from "../model/route";
 import {RouteTotal} from "../model/route-total";
 
 @Component({
-  selector: 'app-takeover-dialog',
-  templateUrl: './takeover-dialog.component.html',
-  styleUrl: './takeover-dialog.component.css'
+    selector: 'app-takeover-dialog',
+    templateUrl: './takeover-dialog.component.html',
+    styleUrl: './takeover-dialog.component.css',
+    standalone: false
 })
 export class TakeoverDialogComponent {
   @Input() displayDialog: boolean = false;

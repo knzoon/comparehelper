@@ -2,9 +2,10 @@ import {Component, EventEmitter, Input, input, Output} from '@angular/core';
 import {ZoneTakeoverSummary} from "../model/zone-takeover-summary";
 
 @Component({
-  selector: 'app-zone-summary-dialog',
-  templateUrl: './zone-summary-dialog.component.html',
-  styleUrl: './zone-summary-dialog.component.css'
+    selector: 'app-zone-summary-dialog',
+    templateUrl: './zone-summary-dialog.component.html',
+    styleUrl: './zone-summary-dialog.component.css',
+    standalone: false
 })
 export class ZoneSummaryDialogComponent {
   @Input() displayDialog: boolean = false;

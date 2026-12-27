@@ -3,9 +3,10 @@ import {User} from "../model/user";
 import {CompareService} from "../compare.service";
 
 @Component({
-  selector: 'app-manage-group-dialog',
-  templateUrl: './manage-group-dialog.component.html',
-  styleUrl: './manage-group-dialog.component.css'
+    selector: 'app-manage-group-dialog',
+    templateUrl: './manage-group-dialog.component.html',
+    styleUrl: './manage-group-dialog.component.css',
+    standalone: false
 })
 export class ManageGroupDialogComponent {
   @Input() displayDialog: boolean = false;

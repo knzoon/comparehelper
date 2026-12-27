@@ -1,9 +1,10 @@
 import {Component, EventEmitter, Input, Output} from '@angular/core';
 
 @Component({
-  selector: 'app-donate-dialog',
-  templateUrl: './donate-dialog.component.html',
-  styleUrl: './donate-dialog.component.css'
+    selector: 'app-donate-dialog',
+    templateUrl: './donate-dialog.component.html',
+    styleUrl: './donate-dialog.component.css',
+    standalone: false
 })
 export class DonateDialogComponent {
   @Input() displayDialog: boolean = false;

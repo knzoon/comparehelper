@@ -2,9 +2,10 @@ import {Component, EventEmitter, Input, Output} from '@angular/core';
 import {ToplistUniqueUserForArea} from "../model/toplist-unique-user-for-area";
 
 @Component({
-  selector: 'app-toplist-zone-area-dialog',
-  templateUrl: './toplist-zone-area-dialog.component.html',
-  styleUrl: './toplist-zone-area-dialog.component.css'
+    selector: 'app-toplist-zone-area-dialog',
+    templateUrl: './toplist-zone-area-dialog.component.html',
+    styleUrl: './toplist-zone-area-dialog.component.css',
+    standalone: false
 })
 export class ToplistZoneAreaDialogComponent {
   @Input() displayDialog: boolean = false;

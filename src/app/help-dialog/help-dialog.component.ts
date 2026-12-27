@@ -1,9 +1,10 @@
 import {Component, EventEmitter, Input, Output} from '@angular/core';
 
 @Component({
-  selector: 'app-help-dialog',
-  templateUrl: './help-dialog.component.html',
-  styleUrl: './help-dialog.component.css'
+    selector: 'app-help-dialog',
+    templateUrl: './help-dialog.component.html',
+    styleUrl: './help-dialog.component.css',
+    standalone: false
 })
 export class HelpDialogComponent {
   @Input() displayDialog: boolean = false;
