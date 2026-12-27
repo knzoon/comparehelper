@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import {HttpClient} from "@angular/common/http";
+import { HttpClient } from "@angular/common/http";
 import {delay, Observable, of} from "rxjs";
 import {TurfEffort} from "./model/turf-effort";
 import {User} from "./model/user";

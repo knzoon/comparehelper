@@ -5,7 +5,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { AppComponent } from './app.component';
 import {ButtonModule} from "primeng/button";
 import {FormsModule} from "@angular/forms";
-import {HttpClientModule} from "@angular/common/http";
+import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http";
 import { ManageGroupDialogComponent } from './manage-group-dialog/manage-group-dialog.component';
 import {DialogModule} from "primeng/dialog";
 import {AutoCompleteModule} from "primeng/autocomplete";
@@ -22,33 +22,26 @@ import { DonateDialogComponent } from './donate-dialog/donate-dialog.component';
 import { ZoneSummaryDialogComponent } from './zone-summary-dialog/zone-summary-dialog.component';
 import { ToplistZoneAreaDialogComponent } from './toplist-zone-area-dialog/toplist-zone-area-dialog.component';
 
-@NgModule({
-  declarations: [
-    AppComponent,
-    ManageGroupDialogComponent,
-    TakeoverSummaryDialogComponent,
-    TakeoverDialogComponent,
-    HelpDialogComponent,
-    DonateDialogComponent,
-    ZoneSummaryDialogComponent,
-    ToplistZoneAreaDialogComponent
-  ],
-  imports: [
-    BrowserModule,
-    BrowserAnimationsModule,
-    HttpClientModule,
-    FormsModule,
-    ButtonModule,
-    DialogModule,
-    AutoCompleteModule,
-    ListboxModule,
-    CheckboxModule,
-    CardModule,
-    TableModule,
-    ChartModule,
-    TooltipModule
-  ],
-  providers: [],
-  bootstrap: [AppComponent]
-})
+@NgModule({ declarations: [
+        AppComponent,
+        ManageGroupDialogComponent,
+        TakeoverSummaryDialogComponent,
+        TakeoverDialogComponent,
+        HelpDialogComponent,
+        DonateDialogComponent,
+        ZoneSummaryDialogComponent,
+        ToplistZoneAreaDialogComponent
+    ],
+    bootstrap: [AppComponent], imports: [BrowserModule,
+        BrowserAnimationsModule,
+        FormsModule,
+        ButtonModule,
+        DialogModule,
+        AutoCompleteModule,
+        ListboxModule,
+        CheckboxModule,
+        CardModule,
+        TableModule,
+        ChartModule,
+        TooltipModule], providers: [provideHttpClient(withInterceptorsFromDi())] })
 export class AppModule { }
