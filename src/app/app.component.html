@@ -14,7 +14,7 @@
     <ng-template pTemplate="header">
       <div class="flex align-items-center justify-content-between bg-blue-50">
         <div class="text-lg font-semibold m-3">
-             Användare att jämföra
+          Användare att jämföra
         </div>
         <div class="align-items-center m-3">
           <p-button id="manageGroup" icon="pi pi-user-edit" pTooltip="Sök fram och völj vilka turfare du vill jämföra" (click)="showManageGroupDialog()"></p-button>
@@ -22,7 +22,7 @@
       </div>
     </ng-template>
     <div class="grid">
-      <ng-container *ngFor="let userDecorated of groupDecorated">
+      @for (userDecorated of groupDecorated; track userDecorated) {
         <div class="col-1">
           <p-checkbox name="usergroup" [value]="userDecorated.user" [(ngModel)]="selectedUsers" (onChange)="handleUserselection()"></p-checkbox>
         </div>
@@ -44,7 +44,7 @@
             {{user.username}}
           </div>
         </ng-template>
-      </ng-container>
+      }
     </div>
   </p-card>
 
